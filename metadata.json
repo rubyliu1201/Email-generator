@@ -1,0 +1,6 @@
+{
+  "name": "Email to Link",
+  "description": "Quickly convert any email address into a clickable 'mailto:' link or HTML snippet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
